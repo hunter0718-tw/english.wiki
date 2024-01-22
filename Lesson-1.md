@@ -1,15 +1,13 @@
-Excuse me
+Excuse me!
 
-Yes
+Yes?
 
 Is this your handbag?
 
-pardan
+Pardon?
 
-Is this your hanbag?
+Is this your handbag?
 
-Yes,it is.
+Yes, it is.
 
-Thank you vaere much.
-
-
+Thank you very much.
